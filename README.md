@@ -34,14 +34,27 @@ Glavne funkcionalnosti
 -	Nakon uspešne provere, beleži se prisustvo delegata.
 -	Sprečava se višestruko korišćenje iste ulaznice.
 
-### 3. Evidencija prisustva
+### 3. Tipovi ulaznica
+
+Sistem podržava dve kategorije ulaznica:
+
+-	**Obična ulaznica (Regular):** Standardna ulaznica koja omogućava delegatu pristup događaju.
+-	**VIP ulaznica:** Ulaznica koja delegatu omogućava VIP status i pripadajuće pogodnosti.
+
+Prilikom skeniranja QR koda, pored informacija o validnosti ulaznice, sistem treba jasno da prikaže i njen tip.
+
+Na ovaj način članovi organizacije mogu odmah da prepoznaju da li delegat poseduje običnu ili VIP ulaznicu i da u skladu sa tim postupe prilikom registracije i ulaska na događaj.
+
+Tip ulaznice mora biti jasno vidljiv kako bi se izbegle greške prilikom kontrole pristupa.
+
+### 4. Evidencija prisustva
 
 -	Za svakog delegata vodi se evidencija o prisustvu.
 -	Beleži se vreme uspešne registracije dolaska.
 -	Organizacija ima pregled delegata koji su se pojavili na događaju.
 -	Omogućena je provera ukupnog broja registrovanih i prisutnih delegata.
 
-### 4. Administracija
+### 5. Administracija
 
 Organizacija treba da ima mogućnost upravljanja i pregleda relevantnih informacija o ulaznicama i delegatima.
 
